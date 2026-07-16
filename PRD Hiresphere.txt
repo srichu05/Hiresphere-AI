@@ -1,0 +1,310 @@
+# Product Requirements Document (PRD)
+
+## 1\. Overview
+
+**App/Website Name:** HireSphere AI
+
+HireSphere AI is a conversational HR assistant web application designed to revolutionize resume analysis and talent evaluation through lightweight Natural Language Processing techniques. The platform enables users to upload resumes, receive intelligent skill extraction, job role recommendations, and identify competency gaps while providing real-time HR guidance through an interactive chat interface.
+
+The application targets students, job seekers, entry-level recruiters, and HR professionals who need quick, accurate resume evaluation and career guidance. It solves the critical problem of unstructured resume analysis, inefficient skill mapping, and lack of immediate HR consultation, providing instant insights that traditionally require extensive manual review and expertise.
+
+## 2\. Essential Core Features
+
+### Resume Analysis Engine
+
+* **Text and File Upload**: Accept resume content via direct text input or .txt file upload
+* **Skill Extraction**: Automatically identify and categorize technical and soft skills using keyword matching and TF-IDF analysis
+* **Job Role Mapping**: Match candidate profiles to suitable positions based on extracted skills and experience
+* **Gap Analysis**: Identify missing competencies for target roles and provide improvement recommendations
+
+### Conversational Chat Interface
+
+* **Natural Language Processing**: Process user queries with intent detection and context understanding
+* **Real-time Interaction**: Instant responses to resume-related questions and career guidance
+* **Multi-turn Conversations**: Maintain context across conversation sessions
+* **Query Classification**: Automatically categorize user intents (resume analysis, job inquiry, general HR questions)
+
+### HR Knowledge Base
+
+* **FAQ System**: Comprehensive database of HR-related questions and answers
+* **Similarity-based Retrieval**: Use cosine similarity and TF-IDF for accurate response matching
+* **Career Guidance**: Provide personalized advice based on user profiles and industry trends
+
+### Analytics Dashboard
+
+* **Resume Insights**: Visual representation of extracted skills, strengths, and improvement areas
+* **Role Compatibility**: Percentage match scores for different job positions
+* **Skill Trends**: Industry-relevant skill recommendations and market demand insights
+
+### User Management
+
+* **Profile Creation**: Basic user registration and profile management
+* **Resume History**: Store and track multiple resume versions and analyses
+* **Progress Tracking**: Monitor skill development and career advancement over time
+
+## 3\. Tech Stack
+
+### Front-End
+
+* **React**: Component-based UI development with hooks and state management
+* **Tailwind CSS**: Utility-first styling framework for responsive design
+* **Vite**: Fast build tool and development server
+
+### Back-End
+
+* **Supabase**: Complete backend solution including:
+    * Authentication and user management
+    * PostgreSQL database for storing resumes, skills, and user data
+    * Real-time subscriptions for chat functionality
+    * File storage for resume uploads
+    * Row Level Security for data protection
+
+### AI Integration
+
+* **OpenAI GPT-4o**: Natural language processing for:
+    * Advanced resume analysis and skill extraction
+    * Conversational chat responses
+    * Intent classification and context understanding
+    * Personalized career recommendations
+
+### APIs & Integrations
+
+* **File Processing APIs**: Handle various resume formats and text extraction
+* **Skills Database Integration**: Connect to comprehensive skill taxonomies
+* **Job Market APIs**: Real-time job market data and trending skills
+* **Email Services**: Automated notifications and reports via Supabase
+
+### Technical Requirements
+
+* **Responsive Design**: Mobile-first approach with cross-device compatibility
+* **Real-time Processing**: Instant analysis and chat responses
+* **Security**: Encrypted data storage and secure API communications
+* **Performance Optimization**: Lazy loading and efficient state management
+
+## 4\. Design Preferences
+
+### Interface
+
+The design should embody a modern, professional aesthetic with clean lines and intuitive navigation, creating a trustworthy environment for career-focused interactions while maintaining approachability through conversational elements.
+
+### Color Palette
+
+* **Primary**: Deep Blue (#1E40AF) - conveying professionalism and trust
+* **Secondary**: Slate Gray (#64748B) - for supporting text and subtle elements
+* **Accent**: Emerald Green (#10B981) - highlighting positive actions and success metrics
+
+### Typography
+
+* **Headings**: Inter (modern, professional sans-serif for strong hierarchy)
+* **Body Text**: System UI fonts (optimized for readability across devices)
+
+### Additional Design Considerations
+
+* **Glassmorphism effects** for modern card components
+* **Subtle animations** for state transitions and loading indicators
+* **Accessibility compliance** with WCAG 2.1 standards
+* **Dark/light mode** support for user preference
+
+## 5\. All Screens/Pages
+
+### Landing Page (`/`)
+
+**UI Elements:**
+
+* Hero section with value proposition and CTA button
+* Feature highlights with icons and descriptions
+* Sample resume analysis preview
+* User testimonials or success metrics
+* Footer with navigation links
+
+**Navigation:** Entry point to application, routes to signup/login or direct resume upload
+
+### Authentication Pages
+
+#### Sign Up (`/signup`)
+
+**UI Elements:**
+
+* Registration form (email, password, confirm password, name)
+* Social login options
+* Terms of service checkbox
+* "Already have account" link to login
+
+#### Login (`/login`)
+
+**UI Elements:**
+
+* Login form (email, password)
+* "Remember me" checkbox
+* "Forgot password" link
+* "Create account" link to signup
+
+**Navigation:** Routes to dashboard upon successful authentication
+
+### Main Dashboard (`/dashboard`)
+
+**UI Elements:**
+
+* Welcome message with user name
+* Quick action buttons (Upload Resume, Start Chat, View History)
+* Recent analysis summary cards
+* Skill progress visualization
+* Recommended actions panel
+* Navigation sidebar/header
+
+**Navigation:** Central hub accessing all major features
+
+### Resume Upload Page (`/upload`)
+
+**UI Elements:**
+
+* Drag-and-drop file upload area
+* Text input option for copy-paste
+* File format instructions and limitations
+* Progress indicator during upload
+* "Analyze Now" button
+* Previous uploads list
+
+**Navigation:** Routes to analysis results page upon completion
+
+### Analysis Results Page (`/analysis/:id`)
+
+**UI Elements:**
+
+* Resume content display panel
+* Extracted skills categorized list
+* Job role recommendations with match percentages
+* Missing skills identification
+* Downloadable analysis report
+* "Start Chat" button for follow-up questions
+* Social sharing options
+
+**Navigation:** Access from dashboard history or direct from upload
+
+### Chat Interface (`/chat`)
+
+**UI Elements:**
+
+* Conversation history panel
+* Message input field with send button
+* Typing indicators
+* Quick suggestion buttons
+* File attachment option
+* Clear conversation button
+* Export chat transcript option
+
+**Navigation:** Accessible from any page via floating action button or main menu
+
+### Profile Management (`/profile`)
+
+**UI Elements:**
+
+* User information edit form
+* Password change section
+* Notification preferences
+* Account deactivation option
+* Resume management (upload, delete, set primary)
+* Privacy settings
+
+**Navigation:** Accessible from user avatar dropdown menu
+
+### History Page (`/history`)
+
+**UI Elements:**
+
+* Chronological list of resume analyses
+* Search and filter options
+* Analysis summary cards with timestamps
+* Comparison tool between analyses
+* Delete/archive options
+* Export functionality
+
+**Navigation:** Accessible from dashboard and main navigation
+
+### Help Center (`/help`)
+
+**UI Elements:**
+
+* FAQ accordion sections
+* Search functionality
+* Category-based help topics
+* Contact support form
+* Video tutorials embedded
+* Download user manual
+
+**Navigation:** Accessible from footer and help icon in header
+
+## 6\. App Menu and Navigation Structure
+
+### Primary Navigation System
+
+**Horizontal Navigation Bar** for desktop and tablet views with responsive hamburger menu for mobile devices.
+
+### Navigation Hierarchy
+
+```
+Header Navigation:
+├── Logo (links to dashboard)
+├── Dashboard
+├── Upload Resume
+├── Chat
+├── History
+├── Help
+└── User Avatar Dropdown
+    ├── Profile Settings
+    ├── Notifications
+    └── Logout
+
+Footer Navigation:
+├── About Us
+├── Privacy Policy
+├── Terms of Service
+├── Contact Support
+└── API Documentation
+```
+
+### Navigation Behavior
+
+* **Sticky header** remains visible during scrolling
+* **Active page indicators** highlight current location
+* **Breadcrumb navigation** for deep pages
+* **Quick access floating action button** for chat functionality
+* **Responsive collapse** to hamburger menu on mobile devices
+* **Contextual navigation** within analysis results and chat interfaces
+
+## 7\. User Flow
+
+### Primary User Journey
+
+1. **Landing & Registration**
+    * User visits landing page and learns about HireSphere AI capabilities
+    * User clicks "Get Started" and creates account via signup form
+    * Email verification confirms account creation
+2. **Initial Resume Upload**
+    * User redirected to dashboard with onboarding tooltip guidance
+    * User clicks "Upload Resume" and navigates to upload page
+    * User either drags file or pastes resume text into input field
+    * System validates file format and initiates processing
+3. **AI Analysis Processing**
+    * Progress indicator shows analysis stages (parsing, skill extraction, role matching)
+    * OpenAI GPT-4o processes resume content and generates insights
+    * System categorizes extracted skills and maps to job roles database
+4. **Results Review**
+    * User automatically redirected to analysis results page
+    * Comprehensive display shows extracted skills, recommended roles, and gap analysis
+    * User reviews match percentages and missing competencies
+    * User can download detailed report or save to history
+5. **Interactive Chat Consultation**
+    * User clicks "Ask Questions" to open chat interface
+    * AI assistant provides personalized career guidance and answers resume-specific questions
+    * Multi-turn conversation allows deep exploration of career options
+    * Chat history saved for future reference
+6. **Profile Building & Tracking**
+    * User uploads multiple resume versions to track improvement
+    * System maintains profile with skill development timeline
+    * Recommendations evolve based on user progress and market trends
+7. **Ongoing Engagement**
+    * User regularly uploads updated resumes to monitor progress
+    * Chat assistant provides continuous career guidance
+    * History page allows comparison of analysis results over time
+    * Email notifications alert user to new opportunities and skill trends

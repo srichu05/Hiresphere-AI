@@ -1,0 +1,72 @@
+{
+  "folders": [
+    {
+      "name": "HireSphere AI (Root)",
+      "path": "."
+    },
+    {
+      "name": "Backend (FastAPI)",
+      "path": "hiresphere-backend"
+    },
+    {
+      "name": "Frontend (React/Vite)",
+      "path": "hiresphere-frontend"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:Backend (FastAPI)}/venv/bin/python3",
+    "python.envFile": "${workspaceFolder:Backend (FastAPI)}/.env"
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Backend: FastAPI (uvicorn)",
+        "type": "python",
+        "request": "launch",
+        "module": "uvicorn",
+        "args": [
+          "app.main:app",
+          "--reload",
+          "--host", "0.0.0.0",
+          "--port", "8000"
+        ],
+        "cwd": "${workspaceFolder:Backend (FastAPI)}",
+        "python": "${workspaceFolder:Backend (FastAPI)}/venv/bin/python3",
+        "envFile": "${workspaceFolder:Backend (FastAPI)}/.env",
+        "justMyCode": true
+      }
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Start Backend",
+        "type": "shell",
+        "command": "bash start_backend.sh",
+        "options": {
+          "cwd": "${workspaceFolder:Backend (FastAPI)}"
+        },
+        "group": "build",
+        "presentation": {
+          "reveal": "always",
+          "panel": "new"
+        }
+      },
+      {
+        "label": "Start Frontend",
+        "type": "shell",
+        "command": "bash start_frontend.sh",
+        "options": {
+          "cwd": "${workspaceFolder:Frontend (React/Vite)}"
+        },
+        "group": "build",
+        "presentation": {
+          "reveal": "always",
+          "panel": "new"
+        }
+      }
+    ]
+  }
+}

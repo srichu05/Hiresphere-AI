@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+spacy
+scikit-learn
+google-genai
+supabase
+python-dotenv
+pydantic
+python-jose[cryptography]

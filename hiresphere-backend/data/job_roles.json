@@ -1,0 +1,14 @@
+{
+  "Frontend Developer": ["javascript", "react", "html", "css", "typescript", "tailwind", "git", "responsive design", "ui/ux"],
+  "Backend Developer": ["python", "nodejs", "sql", "rest api", "docker", "git", "postgresql", "system design"],
+  "Full Stack Developer": ["javascript", "react", "nodejs", "sql", "git", "docker", "rest api", "html", "css"],
+  "Data Scientist": ["python", "machine learning", "pandas", "numpy", "scikit-learn", "sql", "deep learning", "nlp"],
+  "ML Engineer": ["python", "tensorflow", "pytorch", "machine learning", "deep learning", "docker", "aws", "mlops"],
+  "DevOps Engineer": ["docker", "kubernetes", "aws", "ci/cd", "linux", "terraform", "git", "networking"],
+  "Cloud Architect": ["aws", "azure", "gcp", "kubernetes", "terraform", "docker", "system design", "networking"],
+  "Data Analyst": ["sql", "python", "pandas", "excel", "data visualization", "analytical", "postgresql"],
+  "Mobile Developer": ["kotlin", "swift", "react", "javascript", "git", "rest api", "firebase"],
+  "Cybersecurity Engineer": ["cybersecurity", "networking", "linux", "python", "aws", "ethical hacking"],
+  "HR Manager": ["communication", "leadership", "teamwork", "project management", "presentation", "adaptability"],
+  "Product Manager": ["project management", "agile", "scrum", "jira", "communication", "analytical", "leadership"]
+}

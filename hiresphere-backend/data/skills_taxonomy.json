@@ -1,0 +1,17 @@
+{
+  "technical": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "go", "rust", "kotlin", "swift",
+    "react", "angular", "vue", "nextjs", "nodejs", "express", "django", "flask", "fastapi", "spring",
+    "sql", "postgresql", "mysql", "mongodb", "redis", "firebase", "supabase",
+    "aws", "azure", "gcp", "docker", "kubernetes", "terraform", "ci/cd", "git", "linux",
+    "machine learning", "deep learning", "nlp", "tensorflow", "pytorch", "scikit-learn", "pandas", "numpy",
+    "rest api", "graphql", "microservices", "system design", "data structures", "algorithms",
+    "html", "css", "tailwind", "figma", "ui/ux", "responsive design",
+    "cybersecurity", "networking", "devops", "agile", "scrum", "jira"
+  ],
+  "soft": [
+    "communication", "leadership", "teamwork", "problem solving", "critical thinking",
+    "time management", "adaptability", "creativity", "project management", "collaboration",
+    "analytical", "detail-oriented", "self-motivated", "multitasking", "presentation"
+  ]
+}
